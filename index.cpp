@@ -38,6 +38,9 @@ int main()
         cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
         cout << "-----------We serve fresh cooked meals, like rice dishes, curries, soups, or traditional lunches.----------" << endl<<endl;
 
+        cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
+        cout << "-----------We serve fresh cooked meals, like rice dishes, curries, soups, or traditional lunches.----------" << endl<<endl;
+
         cout<<"What would you like to eat today";
         cin>>Menu_Choice;
 
