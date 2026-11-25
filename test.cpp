@@ -55,11 +55,11 @@ int main()
             // {
 
             // }
-            int i = 0;
-            while (student_ID != student_IDS[i])
+            int s = 0;
+            while (student_ID != student_IDS[s])
             {
                 cout << "Invalid ID Please enter a correct REG NUM";
-                i++;
+                s++;
             }
 
             cout << "--------------------Assalam o Alikum " << student_ID << "----------------------" << endl;
@@ -334,8 +334,8 @@ int main()
 
                 case 2:{
                     /* code */
-                    cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
-                    cout << "-----------We serve fresh cooked meals, like rice dishes, Burgers, soups, or traditional lunches.----------" << endl
+                    cout << "--------------------Welcome to Fast Food Corner----------------------" << endl;
+                    cout << "-----------A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles..----------" << endl
                         << endl;
                     cout << "Here is the detailed menu" << endl;
                     cout << "Rice Section (Enter 1 to accses)" << endl;
