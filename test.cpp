@@ -19,17 +19,26 @@ int main()
     const int student_IDS[10] = {798, 238, 189, 489, 579, 1022, 211, 230, 322, 344};
     // int student_ID_Check=0;
     string user_Selection, Main_Choice;
-    int Menu_Choice, student_ID,Shop_Choice;
-    int Rice_Section_Choice,Rice_Section_Plate_Choice;
-    int Soup_Section_Choice,Soup_Section_Bowl_Choice,Bowl_Length;
+    int Menu_Choice, student_ID, Shop_Choice;
+    int Rice_Section_Choice, Rice_Section_Plate_Choice;
+    int Soup_Section_Choice, Soup_Section_Bowl_Choice, Bowl_Length;
     int Burger_Section_Choice, Burger_Length;
-    int Sandwiches_Section_Choice,Sandwiches_Length;
-    int Fries_Section_Choice,Fries_Section_Plate_Choice;
-    // int ;
-    // int ;
-    // int ;
+    int Sandwiches_Section_Choice, Sandwiches_Length;
+    int Fries_Section_Choice, Fries_Section_Plate_Choice;
+    int Shop_Owner_Choice, Shop_Owner_Password, Shop_Owner_Id;
+    int Shop_1_Id = 501;
+    int Shop_2_Id = 502;
+    int Shop_3_Id = 503;
+    int Shop_4_Id = 504;
+    int Shop_5_Id = 505;
 
-
+    int Shop_1_Password = 1111;
+    int Shop_2_Password = 2222;
+    int Shop_3_Password = 3333;
+    int Shop_4_Password = 4444;
+    int Shop_5_Password = 5555;
+    // int ;
+    // int ;
 
     cout << "================CAMPUS CANTEEN MANAGMENT SOFTWARE================" << endl;
     cout << "--------------------Welcome to the CANTEEN----------------------" << endl;
@@ -66,7 +75,9 @@ int main()
             int s = 0;
             while (student_ID != student_IDS[s])
             {
-                cout << "Invalid ID Please enter a correct REG NUM";
+                cout << "Invalid ID Please enter a correct REG NUM : ";
+                cin >> student_ID;
+
                 s++;
             }
 
@@ -98,491 +109,637 @@ int main()
                  << endl;
             cin >> Shop_Choice;
 
-            switch (Shop_Choice) 
+            switch (Shop_Choice)
             {
-                case 1:{
-                    /* code */
-                    cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
-                    cout << "-----------We serve fresh cooked meals, like rice dishes, soups, or traditional lunches.----------" << endl
-                        << endl;
-                    cout << "Here is the detailed menu" << endl;
-                    cout << "Rice Section (Enter 1 to accses)" << endl;
-                    cout << "Soups(Enter 2 to accses)" << endl;
-                    // cout << "Burgers (Enter 3 to accses)" << endl;
-                    // cout << "Sandwiches (Enter 4 to accses)" << endl;
+            case 1:
+            {
+                /* code */
+                cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
+                cout << "-----------We serve fresh cooked meals, like rice dishes, soups, or traditional lunches.----------" << endl
+                     << endl;
+                cout << "Here is the detailed menu" << endl;
+                cout << "Rice Section (Enter 1 to accses)" << endl;
+                cout << "Soups(Enter 2 to accses)" << endl;
+                // cout << "Burgers (Enter 3 to accses)" << endl;
+                // cout << "Sandwiches (Enter 4 to accses)" << endl;
 
-                    cout << "What would you like to eat today";
-                    cin >> Menu_Choice;
+                cout << "What would you like to eat today";
+                cin >> Menu_Choice;
 
-                    switch (Menu_Choice)
+                switch (Menu_Choice)
+                {
+                case 1:
+                {
+
+                    cout << "Welcome to Rice Section.We have the following variaty in Rice" << endl;
+                    cout << "Boiled Rice With Daal (Enter 1 to accses)" << endl;
+                    cout << "Birayni (Enter 2 to accses)" << endl;
+                    cout << "Yakhni pulao(Enter 3 to accses)" << endl;
+                    cout << "Chinese pulao (Enter 4 to accses)" << endl;
+
+                    cin >> Rice_Section_Choice;
+                    switch (Rice_Section_Choice)
                     {
-                        case 1:{
+                    case 1:
 
-                            cout << "Welcome to Rice Section.We have the following variaty in Rice" << endl;
-                            cout << "Boiled Rice With Daal (Enter 1 to accses)" << endl;
-                            cout << "Birayni (Enter 2 to accses)" << endl;
-                            cout << "Yakhni pulao(Enter 3 to accses)" << endl;
-                            cout << "Chinese pulao (Enter 4 to accses)" << endl;
+                        cout << "One full plate of Plain Boiled Rice is 100RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
 
-                            cin >> Rice_Section_Choice;
-                            switch (Rice_Section_Choice)
-                            {
-                            case 1:
+                        // Here the price calculation of  rice will be calculated
 
-                                cout << "One full plate of Plain Boiled Rice is 100RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
+                        break;
 
-                                // Here the price calculation of  rice will be calculated
+                    case 2:
 
-                                break;
+                        cout << "One full plate of Biryani is 250RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
 
-                            case 2:
+                        // Here the price calculation of  rice will be calculated
 
-                                cout << "One full plate of Biryani is 250RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
+                        break;
 
-                                // Here the price calculation of  rice will be calculated
+                    case 3:
 
-                                break;
+                        cout << "One full plate of Yakhni Pulao is 280RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
 
-                            case 3:
+                        // Here the price calculation of  rice will be calculated
 
-                                cout << "One full plate of Yakhni Pulao is 280RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
+                        break;
 
-                                // Here the price calculation of  rice will be calculated
+                    case 4:
 
-                                break;
+                        cout << "One full plate of Chinese Pulao is 300RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
 
-                            case 4:
+                        // Here the price calculation of  rice will be calculated
 
-                                cout << "One full plate of Chinese Pulao is 300RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
-
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
-                        case 2:{
-                            cout << "Welcome to Soup Section.We have the following variaty in Soup" << endl;
-                            cout << "Chicken Soup (Enter 1 to accses)" << endl;
-                            cout << "Vegetable Soup (Enter 2 to accses)" << endl;
-                            cout << "Corn Soup (Enter 3 to accses)" << endl;
-
-                            cin >> Soup_Section_Choice;
-                            switch (Soup_Section_Choice)
-                            {
-                            case 1:
-                                cout << "One Full Bowl of Chicken Soup is 300RS-/ ONLY" << endl;
-                                cout << "One Half Bowl of Chicken Soup is 150RS-/ ONLY" << endl;
-                                cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
-                                cin >> Bowl_Length;
-                                if (Bowl_Length == 1)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                if (Bowl_Length == 2)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                else
-                                {
-                                    cout << "Please enter correct option" << endl;
-                                }
-
-                                break;
-
-                            case 2:
-
-                                cout << "One Full Bowl of Vegetable Soup is 250RS-/ ONLY" << endl;
-                                cout << "One Half Bowl of Vegetable Soup is 120RS-/ ONLY" << endl;
-                                cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
-                                cin >> Bowl_Length;
-                                if (Bowl_Length == 1)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                if (Bowl_Length == 2)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                else
-                                {
-                                    cout << "Please enter correct option" << endl;
-                                }
-
-                                break;
-
-                            case 3:
-
-                                cout << "One Full Bowl of Corn Soup is 180RS-/ ONLY" << endl;
-                                cout << "One Half Bowl of Corn Soup is 60RS-/ ONLY" << endl;
-                                cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
-                                cin >> Bowl_Length;
-                                if (Bowl_Length == 1)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                if (Bowl_Length == 2)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                else
-                                {
-                                    cout << "Please enter correct option" << endl;
-                                }
-
-                                break;
-
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
-
-                        // case 3:{
-                        //     cout << "Welcome to Burger Section.We have the following variaty in Burgers" << endl;
-                        //     cout << "Zinger Burger (Enter 1 to accses)" << endl;
-                        //     cout << "Cheese burger (Enter 2 to accses)" << endl;
-                        //     cin >> Burger_Section_Choice;
-                        //     switch (Burger_Section_Choice)
-                        //     {
-                        //     case 1:
-                        //         cout << "One Zinger Burger is 350RS-/ ONLY" << endl;
-                        //         cout << "How many Burgers you want" << endl;
-                        //         cin >> Burger_Length;
-                        //         // Here the price calculation of  rice will be calculated
-
-                        //         break;
-
-                        //     case 2:
-
-                        //         cout << "One Cheese Burger is 300RS-/ ONLY" << endl;
-                        //         cout << "How many Burgers you want" << endl;
-                        //         cin >> Burger_Length;
-                        //         // Here the price calculation of  rice will be calculated
-
-                        //         break;
-
-                        //     default:
-                        //         cout << "Please Choose correct option from the menu" << endl;
-                        //         break;
-                        //     }
-
-                        //     break;
-                        // }
-
-                        // case 4:{
-                        //     cout << "Welcome to Sandwiches Section.We have the following variaty in Sandwiches" << endl;
-                        //     cout << "Chicken Sandwiches (Enter 1 to accses)" << endl;
-                        //     cout << "Vegetable Sandwiches (Enter 2 to accses)" << endl;
-
-                        //     cin >> Sandwiches_Section_Choice;
-                        //     switch (Sandwiches_Section_Choice)
-                        //     {
-                        //     case 1:
-                        //         cout << "One Chicken Sandwiches is 250RS-/ ONLY" << endl;
-                        //         cout << "How many Burgers you want" << endl;
-                        //         cin >> Sandwiches_Length;
-                        //         // Here the price calculation of  rice will be calculated
-
-                        //         break;
-
-                        //     case 2:
-
-                        //         cout << "One Vegetable Sandwiches is 150RS-/ ONLY" << endl;
-                        //         cout << "How many Burgers you want" << endl;
-                        //         cin >> Sandwiches_Length;
-                        //         // Here the price calculation of  rice will be calculated
-
-                        //         break;
-
-                        //     default:
-                        //         cout << "Please Choose correct option from the menu" << endl;
-                        //         break;
-                        //     }
-
-                        //     break;
-                        // }
-                    }
-
-                    break;
+                        break;
 
                     default:
-                    {
-                        cout << "Please choose correct option" << endl;
-                    }
-                }
-
-                case 2:{
-                    /* code */
-                    cout << "--------------------Welcome to Fast Food Corner----------------------" << endl;
-                    cout << "-----------A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles..----------" << endl
-                        << endl;
-                    cout << "Here is the detailed menu" << endl;
-                    cout << "Fries Section (Enter 1 to accses)" << endl;
-                    cout << "Pizza(Enter 2 to accses)" << endl;
-                    cout << "Burgers (Enter 3 to accses)" << endl;
-                    cout << "Sandwiches (Enter 4 to accses)" << endl;
-
-                    cout << "What would you like to eat today";
-                    cin >> Menu_Choice;
-
-                    switch (Menu_Choice)
-                    {
-                        case 1:{
-
-                            cout << "Welcome to Fries Section.We have the following variaty in Fries" << endl;
-                            cout << "Plain Fries with sause (Enter 1 to accses)" << endl;
-                            cout << "Jumbo Fries (Enter 2 to accses)" << endl;
-                            cout << "Dounut Fries(Enter 3 to accses)" << endl;
-                            // cout << "Chinese pulao (Enter 4 to accses)" << endl;
-
-                            cin >> Fries_Section_Choice;
-                            switch (Fries_Section_Choice)
-                            {
-                            case 1:
-
-                                cout << "One full plate of Plain Boiled Rice is 100RS-/ ONLY (Half plate also Available)" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Fries_Section_Plate_Choice;
-
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            case 2:
-
-                                cout << "One full plate of Biryani is 250RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
-
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            case 3:
-
-                                cout << "One full plate of Yakhni Pulao is 280RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
-
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            case 4:
-
-                                cout << "One full plate of Chinese Pulao is 300RS-/ ONLY" << endl;
-                                cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
-
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
-                        case 2:{
-                            cout << "Welcome to Soup Section.We have the following variaty in Soup" << endl;
-                            cout << "Chicken Soup (Enter 1 to accses)" << endl;
-                            cout << "Vegetable Soup (Enter 2 to accses)" << endl;
-                            cout << "Corn Soup (Enter 3 to accses)" << endl;
-
-                            cin >> Soup_Section_Choice;
-                            switch (Soup_Section_Choice)
-                            {
-                            case 1:
-                                cout << "One Full Bowl of Chicken Soup is 300RS-/ ONLY" << endl;
-                                cout << "One Half Bowl of Chicken Soup is 150RS-/ ONLY" << endl;
-                                cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
-                                cin >> Bowl_Length;
-                                if (Bowl_Length == 1)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                if (Bowl_Length == 2)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                else
-                                {
-                                    cout << "Please enter correct option" << endl;
-                                }
-
-                                break;
-
-                            case 2:
-
-                                cout << "One Full Bowl of Vegetable Soup is 250RS-/ ONLY" << endl;
-                                cout << "One Half Bowl of Vegetable Soup is 120RS-/ ONLY" << endl;
-                                cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
-                                cin >> Bowl_Length;
-                                if (Bowl_Length == 1)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                if (Bowl_Length == 2)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                else
-                                {
-                                    cout << "Please enter correct option" << endl;
-                                }
-
-                                break;
-
-                            case 3:
-
-                                cout << "One Full Bowl of Corn Soup is 180RS-/ ONLY" << endl;
-                                cout << "One Half Bowl of Corn Soup is 60RS-/ ONLY" << endl;
-                                cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
-                                cin >> Bowl_Length;
-                                if (Bowl_Length == 1)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                if (Bowl_Length == 2)
-                                {
-                                    cout << "Please Enter number of Of bowls you want";
-                                    cin >> Rice_Section_Plate_Choice;
-                                    // Here the price calculation of  rice will be calculated
-                                }
-                                else
-                                {
-                                    cout << "Please enter correct option" << endl;
-                                }
-
-                                break;
-
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
-
-                        case 3:{
-                            cout << "Welcome to Burger Section.We have the following variaty in Burgers" << endl;
-                            cout << "Zinger Burger (Enter 1 to accses)" << endl;
-                            cout << "Cheese burger (Enter 2 to accses)" << endl;
-
-                            cin >> Burger_Section_Choice;
-                            switch (Burger_Section_Choice)
-                            {
-                            case 1:
-                                cout << "One Zinger Burger is 350RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Burger_Length;
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            case 2:
-
-                                cout << "One Cheese Burger is 300RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Burger_Length;
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
-
-                        case 4:{
-                            cout << "Welcome to Sandwiches Section.We have the following variaty in Sandwiches" << endl;
-                            cout << "Chicken Sandwiches (Enter 1 to accses)" << endl;
-                            cout << "Vegetable Sandwiches (Enter 2 to accses)" << endl;
-
-                            cin >> Sandwiches_Section_Choice;
-                            switch (Sandwiches_Section_Choice)
-                            {
-                            case 1:
-                                cout << "One Chicken Sandwiches is 250RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Sandwiches_Length;
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            case 2:
-
-                                cout << "One Vegetable Sandwiches is 150RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Sandwiches_Length;
-                                // Here the price calculation of  rice will be calculated
-
-                                break;
-
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
+                        cout << "Please Choose correct option from the menu" << endl;
+                        break;
                     }
 
                     break;
-
-                   
                 }
+                case 2:
+                {
+                    cout << "Welcome to Soup Section.We have the following variaty in Soup" << endl;
+                    cout << "Chicken Soup (Enter 1 to accses)" << endl;
+                    cout << "Vegetable Soup (Enter 2 to accses)" << endl;
+                    cout << "Corn Soup (Enter 3 to accses)" << endl;
+
+                    cin >> Soup_Section_Choice;
+                    switch (Soup_Section_Choice)
+                    {
+                    case 1:
+                        cout << "One Full Bowl of Chicken Soup is 300RS-/ ONLY" << endl;
+                        cout << "One Half Bowl of Chicken Soup is 150RS-/ ONLY" << endl;
+                        cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
+                        cin >> Bowl_Length;
+                        if (Bowl_Length == 1)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        if (Bowl_Length == 2)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        else
+                        {
+                            cout << "Please enter correct option" << endl;
+                        }
+
+                        break;
+
+                    case 2:
+
+                        cout << "One Full Bowl of Vegetable Soup is 250RS-/ ONLY" << endl;
+                        cout << "One Half Bowl of Vegetable Soup is 120RS-/ ONLY" << endl;
+                        cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
+                        cin >> Bowl_Length;
+                        if (Bowl_Length == 1)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        if (Bowl_Length == 2)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        else
+                        {
+                            cout << "Please enter correct option" << endl;
+                        }
+
+                        break;
+
+                    case 3:
+
+                        cout << "One Full Bowl of Corn Soup is 180RS-/ ONLY" << endl;
+                        cout << "One Half Bowl of Corn Soup is 60RS-/ ONLY" << endl;
+                        cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
+                        cin >> Bowl_Length;
+                        if (Bowl_Length == 1)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        if (Bowl_Length == 2)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        else
+                        {
+                            cout << "Please enter correct option" << endl;
+                        }
+
+                        break;
+
+                    default:
+                        cout << "Please Choose correct option from the menu" << endl;
+                        break;
+                    }
+
+                    break;
+                }
+
+                    // case 3:{
+                    //     cout << "Welcome to Burger Section.We have the following variaty in Burgers" << endl;
+                    //     cout << "Zinger Burger (Enter 1 to accses)" << endl;
+                    //     cout << "Cheese burger (Enter 2 to accses)" << endl;
+                    //     cin >> Burger_Section_Choice;
+                    //     switch (Burger_Section_Choice)
+                    //     {
+                    //     case 1:
+                    //         cout << "One Zinger Burger is 350RS-/ ONLY" << endl;
+                    //         cout << "How many Burgers you want" << endl;
+                    //         cin >> Burger_Length;
+                    //         // Here the price calculation of  rice will be calculated
+
+                    //         break;
+
+                    //     case 2:
+
+                    //         cout << "One Cheese Burger is 300RS-/ ONLY" << endl;
+                    //         cout << "How many Burgers you want" << endl;
+                    //         cin >> Burger_Length;
+                    //         // Here the price calculation of  rice will be calculated
+
+                    //         break;
+
+                    //     default:
+                    //         cout << "Please Choose correct option from the menu" << endl;
+                    //         break;
+                    //     }
+
+                    //     break;
+                    // }
+
+                    // case 4:{
+                    //     cout << "Welcome to Sandwiches Section.We have the following variaty in Sandwiches" << endl;
+                    //     cout << "Chicken Sandwiches (Enter 1 to accses)" << endl;
+                    //     cout << "Vegetable Sandwiches (Enter 2 to accses)" << endl;
+
+                    //     cin >> Sandwiches_Section_Choice;
+                    //     switch (Sandwiches_Section_Choice)
+                    //     {
+                    //     case 1:
+                    //         cout << "One Chicken Sandwiches is 250RS-/ ONLY" << endl;
+                    //         cout << "How many Burgers you want" << endl;
+                    //         cin >> Sandwiches_Length;
+                    //         // Here the price calculation of  rice will be calculated
+
+                    //         break;
+
+                    //     case 2:
+
+                    //         cout << "One Vegetable Sandwiches is 150RS-/ ONLY" << endl;
+                    //         cout << "How many Burgers you want" << endl;
+                    //         cin >> Sandwiches_Length;
+                    //         // Here the price calculation of  rice will be calculated
+
+                    //         break;
+
+                    //     default:
+                    //         cout << "Please Choose correct option from the menu" << endl;
+                    //         break;
+                    //     }
+
+                    //     break;
+                    // }
+                }
+
+                break;
+
+            default:
+            {
+                cout << "Please choose correct option" << endl;
+            }
+            }
+
+            case 2:
+            {
+                /* code */
+                cout << "--------------------Welcome to Fast Food Corner----------------------" << endl;
+                cout << "-----------A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles..----------" << endl
+                     << endl;
+                cout << "Here is the detailed menu" << endl;
+                cout << "Fries Section (Enter 1 to accses)" << endl;
+                cout << "Pizza(Enter 2 to accses)" << endl;
+                cout << "Burgers (Enter 3 to accses)" << endl;
+                cout << "Sandwiches (Enter 4 to accses)" << endl;
+
+                cout << "What would you like to eat today";
+                cin >> Menu_Choice;
+
+                switch (Menu_Choice)
+                {
+                case 1:
+                {
+
+                    cout << "Welcome to Fries Section.We have the following variaty in Fries" << endl;
+                    cout << "Plain Fries with sause (Enter 1 to accses)" << endl;
+                    cout << "Jumbo Fries (Enter 2 to accses)" << endl;
+                    cout << "Dounut Fries(Enter 3 to accses)" << endl;
+                    // cout << "Chinese pulao (Enter 4 to accses)" << endl;
+
+                    cin >> Fries_Section_Choice;
+                    switch (Fries_Section_Choice)
+                    {
+                    case 1:
+
+                        cout << "One full plate of Plain Boiled Rice is 100RS-/ ONLY (Half plate also Available)" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Fries_Section_Plate_Choice;
+
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    case 2:
+
+                        cout << "One full plate of Biryani is 250RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
+
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    case 3:
+
+                        cout << "One full plate of Yakhni Pulao is 280RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
+
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    case 4:
+
+                        cout << "One full plate of Chinese Pulao is 300RS-/ ONLY" << endl;
+                        cout << "Please Enter number of plates you want";
+                        cin >> Rice_Section_Plate_Choice;
+
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    default:
+                        cout << "Please Choose correct option from the menu" << endl;
+                        break;
+                    }
+
+                    break;
+                }
+                case 2:
+                {
+                    cout << "Welcome to Soup Section.We have the following variaty in Soup" << endl;
+                    cout << "Chicken Soup (Enter 1 to accses)" << endl;
+                    cout << "Vegetable Soup (Enter 2 to accses)" << endl;
+                    cout << "Corn Soup (Enter 3 to accses)" << endl;
+
+                    cin >> Soup_Section_Choice;
+                    switch (Soup_Section_Choice)
+                    {
+                    case 1:
+                        cout << "One Full Bowl of Chicken Soup is 300RS-/ ONLY" << endl;
+                        cout << "One Half Bowl of Chicken Soup is 150RS-/ ONLY" << endl;
+                        cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
+                        cin >> Bowl_Length;
+                        if (Bowl_Length == 1)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        if (Bowl_Length == 2)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        else
+                        {
+                            cout << "Please enter correct option" << endl;
+                        }
+
+                        break;
+
+                    case 2:
+
+                        cout << "One Full Bowl of Vegetable Soup is 250RS-/ ONLY" << endl;
+                        cout << "One Half Bowl of Vegetable Soup is 120RS-/ ONLY" << endl;
+                        cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
+                        cin >> Bowl_Length;
+                        if (Bowl_Length == 1)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        if (Bowl_Length == 2)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        else
+                        {
+                            cout << "Please enter correct option" << endl;
+                        }
+
+                        break;
+
+                    case 3:
+
+                        cout << "One Full Bowl of Corn Soup is 180RS-/ ONLY" << endl;
+                        cout << "One Half Bowl of Corn Soup is 60RS-/ ONLY" << endl;
+                        cout << "You want full bowl or half bowl (Enter 1 for full and 2 for half)" << endl;
+                        cin >> Bowl_Length;
+                        if (Bowl_Length == 1)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        if (Bowl_Length == 2)
+                        {
+                            cout << "Please Enter number of Of bowls you want";
+                            cin >> Rice_Section_Plate_Choice;
+                            // Here the price calculation of  rice will be calculated
+                        }
+                        else
+                        {
+                            cout << "Please enter correct option" << endl;
+                        }
+
+                        break;
+
+                    default:
+                        cout << "Please Choose correct option from the menu" << endl;
+                        break;
+                    }
+
+                    break;
+                }
+
+                case 3:
+                {
+                    cout << "Welcome to Burger Section.We have the following variaty in Burgers" << endl;
+                    cout << "Zinger Burger (Enter 1 to accses)" << endl;
+                    cout << "Cheese burger (Enter 2 to accses)" << endl;
+
+                    cin >> Burger_Section_Choice;
+                    switch (Burger_Section_Choice)
+                    {
+                    case 1:
+                        cout << "One Zinger Burger is 350RS-/ ONLY" << endl;
+                        cout << "How many Burgers you want" << endl;
+                        cin >> Burger_Length;
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    case 2:
+
+                        cout << "One Cheese Burger is 300RS-/ ONLY" << endl;
+                        cout << "How many Burgers you want" << endl;
+                        cin >> Burger_Length;
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    default:
+                        cout << "Please Choose correct option from the menu" << endl;
+                        break;
+                    }
+
+                    break;
+                }
+
+                case 4:
+                {
+                    cout << "Welcome to Sandwiches Section.We have the following variaty in Sandwiches" << endl;
+                    cout << "Chicken Sandwiches (Enter 1 to accses)" << endl;
+                    cout << "Vegetable Sandwiches (Enter 2 to accses)" << endl;
+
+                    cin >> Sandwiches_Section_Choice;
+                    switch (Sandwiches_Section_Choice)
+                    {
+                    case 1:
+                        cout << "One Chicken Sandwiches is 250RS-/ ONLY" << endl;
+                        cout << "How many Burgers you want" << endl;
+                        cin >> Sandwiches_Length;
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    case 2:
+
+                        cout << "One Vegetable Sandwiches is 150RS-/ ONLY" << endl;
+                        cout << "How many Burgers you want" << endl;
+                        cin >> Sandwiches_Length;
+                        // Here the price calculation of  rice will be calculated
+
+                        break;
+
+                    default:
+                        cout << "Please Choose correct option from the menu" << endl;
+                        break;
+                    }
+
+                    break;
+                }
+                }
+
+                break;
+            }
             }
             cout << endl;
         }
 
         else if (user_Selection == "shopkeeper")
         {
-            cout << "shopkeeper";
+            cout << "-----------SHOP 1:Hot Meal Stall (Enter 1 to acces Shop No 1) -----------" << endl;
+            cout << "-----------SHOP 2:Fast Food Corner (Enter 2 to acces Shop No 2) -----------" << endl;
+            cout << "-----------SHOP 3:Juice & Beverage Bar (Enter 3 to acces Shop No 3) -----------" << endl;
+            cout << "-----------SHOP 4:Snack & Bakery Shop (Enter 4 to acces Shop No 4) -----------" << endl;
+            cout << "-----------SHOP 5:Tuck Shop (Stationery & Supplies) [Enter 5 to acces Shop No 5] -----------" << endl;
             cout << endl;
+
+            cout << "Please Enter your Your shop";
+            cin >> Shop_Owner_Choice;
+
+            switch (Shop_Owner_Choice)
+            {
+            case 1:{
+                /* code */
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Id;
+
+                while (Shop_Owner_Id != Shop_1_Id)
+                {
+                    cout << "Invalid ID! Please Enter your Id again : ";
+                    cin >> Shop_Owner_Id;
+                }
+
+                cout << "Please Enter your Password : ";
+                cin >> Shop_Owner_Password;
+
+                while (Shop_Owner_Password != Shop_1_Password)
+                {
+                    cout << "Invalid Password! Please Enter your Password again : ";
+                    cin >> Shop_Owner_Password;
+
+                }
+
+                cout << "Welcome to You Shop " << Shop_1_Id;
+
+                break;
+            }
+
+            case 2:{
+                /* code */
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Id;
+
+                while (Shop_Owner_Id != Shop_2_Id)
+                {
+                    cout << "Invalid ID! Please Enter your Id again : ";
+                    cin >> Shop_Owner_Id;
+                }
+
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Password;
+
+                while (Shop_Owner_Password != Shop_2_Password)
+                {
+                    cout << "Invalid Password! Please Enter your Password again : ";
+                    cin >> Shop_Owner_Password;
+                }
+
+                cout << "Welcome to You Shop " << Shop_2_Id;
+
+                break;
+            }
+
+            case 3:{
+                /* code */
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Id;
+
+                while (Shop_Owner_Id != Shop_3_Id)
+                {
+                   cout << "Invalid ID! Please Enter your Id again : ";
+                    cin >> Shop_Owner_Id;
+                }
+
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Password;
+
+                while (Shop_Owner_Password != Shop_3_Password)
+                {
+                   cout << "Invalid Password! Please Enter your Password again : ";
+                    cin >> Shop_Owner_Password;
+                }
+
+                cout << "Welcome to You Shop " << Shop_3_Id;
+
+                break;
+            }
+
+            case 4:{
+                /* code */
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Id;
+
+                while (Shop_Owner_Id != Shop_4_Id)
+                {
+                   cout << "Invalid ID! Please Enter your Id again : ";
+                    cin >> Shop_Owner_Id;
+                }
+
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Password;
+
+                while (Shop_Owner_Password != Shop_4_Password)
+                {
+                    cout << "Invalid Password! Please Enter your Password again : ";
+                    cin >> Shop_Owner_Password;
+                }
+
+                cout << "Welcome to You Shop " << Shop_4_Id;
+
+                break;
+            }
+
+            case 5:{
+                /* code */
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Id;
+
+                while (Shop_Owner_Id != Shop_5_Id)
+                {
+                   cout << "Invalid ID! Please Enter your Id again : ";
+                    cin >> Shop_Owner_Id;
+                }
+
+                cout << "Please Enter your Id : ";
+                cin >> Shop_Owner_Password;
+
+                while (Shop_Owner_Password != Shop_5_Password)
+                {
+                    cout << "Invalid Password! Please Enter your Password again : ";
+                    cin >> Shop_Owner_Password;
+                }
+
+                cout << "Welcome to You Shop " << Shop_5_Id;
+
+                break;
+            }
+
+            
+            default:
+                break;
+            }
         }
 
         else
