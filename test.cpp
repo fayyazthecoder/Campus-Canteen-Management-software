@@ -19,10 +19,18 @@ int main()
     const int student_IDS[10] = {798, 238, 189, 489, 579, 1022, 211, 230, 322, 344};
     // int student_ID_Check=0;
     string user_Selection, Main_Choice;
-    int Menu_Choice, student_ID, Rice_Section_Choice;
-    int Shop_Choice, Rice_Section_Plate_Choice, Soup_Section_Choice;
-    int Bowl_Length, Burger_Section_Choice, Burger_Length;
+    int Menu_Choice, student_ID,Shop_Choice;
+    int Rice_Section_Choice,Rice_Section_Plate_Choice;
+    int Soup_Section_Choice,Soup_Section_Bowl_Choice,Bowl_Length;
+    int Burger_Section_Choice, Burger_Length;
     int Sandwiches_Section_Choice,Sandwiches_Length;
+    int Fries_Section_Choice,Fries_Section_Plate_Choice;
+    // int ;
+    // int ;
+    // int ;
+
+
+
     cout << "================CAMPUS CANTEEN MANAGMENT SOFTWARE================" << endl;
     cout << "--------------------Welcome to the CANTEEN----------------------" << endl;
 
@@ -70,7 +78,7 @@ int main()
             cout << "-----------Description of all five shops are as follow: -----------" << endl
                  << endl;
 
-            // The description e.g that wil be used
+            // The description e.g that wil be usedg
             // • The Hot Meal Stall: This is the main food counter serving daily cooked meals, like rice dishes, curries, soups, or traditional lunches.
             // • The Fast Food Corner: A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles.
             // • The Juice & Beverage Bar: A specialized drink shop selling fresh fruit juices, milkshakes, smoothies, tea, and coffee.
@@ -90,18 +98,18 @@ int main()
                  << endl;
             cin >> Shop_Choice;
 
-            switch (Shop_Choice)
+            switch (Shop_Choice) 
             {
                 case 1:{
                     /* code */
                     cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
-                    cout << "-----------We serve fresh cooked meals, like rice dishes, Burgers, soups, or traditional lunches.----------" << endl
+                    cout << "-----------We serve fresh cooked meals, like rice dishes, soups, or traditional lunches.----------" << endl
                         << endl;
                     cout << "Here is the detailed menu" << endl;
                     cout << "Rice Section (Enter 1 to accses)" << endl;
                     cout << "Soups(Enter 2 to accses)" << endl;
-                    cout << "Burgers (Enter 3 to accses)" << endl;
-                    cout << "Sandwiches (Enter 4 to accses)" << endl;
+                    // cout << "Burgers (Enter 3 to accses)" << endl;
+                    // cout << "Sandwiches (Enter 4 to accses)" << endl;
 
                     cout << "What would you like to eat today";
                     cin >> Menu_Choice;
@@ -111,7 +119,7 @@ int main()
                         case 1:{
 
                             cout << "Welcome to Rice Section.We have the following variaty in Rice" << endl;
-                            cout << "Plain Boiled Rice (Enter 1 to accses)" << endl;
+                            cout << "Boiled Rice With Daal (Enter 1 to accses)" << endl;
                             cout << "Birayni (Enter 2 to accses)" << endl;
                             cout << "Yakhni pulao(Enter 3 to accses)" << endl;
                             cout << "Chinese pulao (Enter 4 to accses)" << endl;
@@ -257,71 +265,70 @@ int main()
                             break;
                         }
 
-                        case 3:{
-                            cout << "Welcome to Burger Section.We have the following variaty in Burgers" << endl;
-                            cout << "Zinger Burger (Enter 1 to accses)" << endl;
-                            cout << "Cheese burger (Enter 2 to accses)" << endl;
+                        // case 3:{
+                        //     cout << "Welcome to Burger Section.We have the following variaty in Burgers" << endl;
+                        //     cout << "Zinger Burger (Enter 1 to accses)" << endl;
+                        //     cout << "Cheese burger (Enter 2 to accses)" << endl;
+                        //     cin >> Burger_Section_Choice;
+                        //     switch (Burger_Section_Choice)
+                        //     {
+                        //     case 1:
+                        //         cout << "One Zinger Burger is 350RS-/ ONLY" << endl;
+                        //         cout << "How many Burgers you want" << endl;
+                        //         cin >> Burger_Length;
+                        //         // Here the price calculation of  rice will be calculated
 
-                            cin >> Burger_Section_Choice;
-                            switch (Burger_Section_Choice)
-                            {
-                            case 1:
-                                cout << "One Zinger Burger is 350RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Burger_Length;
-                                // Here the price calculation of  rice will be calculated
+                        //         break;
 
-                                break;
+                        //     case 2:
 
-                            case 2:
+                        //         cout << "One Cheese Burger is 300RS-/ ONLY" << endl;
+                        //         cout << "How many Burgers you want" << endl;
+                        //         cin >> Burger_Length;
+                        //         // Here the price calculation of  rice will be calculated
 
-                                cout << "One Cheese Burger is 300RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Burger_Length;
-                                // Here the price calculation of  rice will be calculated
+                        //         break;
 
-                                break;
+                        //     default:
+                        //         cout << "Please Choose correct option from the menu" << endl;
+                        //         break;
+                        //     }
 
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
+                        //     break;
+                        // }
 
-                            break;
-                        }
+                        // case 4:{
+                        //     cout << "Welcome to Sandwiches Section.We have the following variaty in Sandwiches" << endl;
+                        //     cout << "Chicken Sandwiches (Enter 1 to accses)" << endl;
+                        //     cout << "Vegetable Sandwiches (Enter 2 to accses)" << endl;
 
-                        case 4:{
-                            cout << "Welcome to Sandwiches Section.We have the following variaty in Sandwiches" << endl;
-                            cout << "Chicken Sandwiches (Enter 1 to accses)" << endl;
-                            cout << "Vegetable Sandwiches (Enter 2 to accses)" << endl;
+                        //     cin >> Sandwiches_Section_Choice;
+                        //     switch (Sandwiches_Section_Choice)
+                        //     {
+                        //     case 1:
+                        //         cout << "One Chicken Sandwiches is 250RS-/ ONLY" << endl;
+                        //         cout << "How many Burgers you want" << endl;
+                        //         cin >> Sandwiches_Length;
+                        //         // Here the price calculation of  rice will be calculated
 
-                            cin >> Sandwiches_Section_Choice;
-                            switch (Sandwiches_Section_Choice)
-                            {
-                            case 1:
-                                cout << "One Chicken Sandwiches is 250RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Sandwiches_Length;
-                                // Here the price calculation of  rice will be calculated
+                        //         break;
 
-                                break;
+                        //     case 2:
 
-                            case 2:
+                        //         cout << "One Vegetable Sandwiches is 150RS-/ ONLY" << endl;
+                        //         cout << "How many Burgers you want" << endl;
+                        //         cin >> Sandwiches_Length;
+                        //         // Here the price calculation of  rice will be calculated
 
-                                cout << "One Vegetable Sandwiches is 150RS-/ ONLY" << endl;
-                                cout << "How many Burgers you want" << endl;
-                                cin >> Sandwiches_Length;
-                                // Here the price calculation of  rice will be calculated
+                        //         break;
 
-                                break;
+                        //     default:
+                        //         cout << "Please Choose correct option from the menu" << endl;
+                        //         break;
+                        //     }
 
-                            default:
-                                cout << "Please Choose correct option from the menu" << endl;
-                                break;
-                            }
-
-                            break;
-                        }
+                        //     break;
+                        // }
                     }
 
                     break;
@@ -338,8 +345,8 @@ int main()
                     cout << "-----------A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles..----------" << endl
                         << endl;
                     cout << "Here is the detailed menu" << endl;
-                    cout << "Rice Section (Enter 1 to accses)" << endl;
-                    cout << "Soups(Enter 2 to accses)" << endl;
+                    cout << "Fries Section (Enter 1 to accses)" << endl;
+                    cout << "Pizza(Enter 2 to accses)" << endl;
                     cout << "Burgers (Enter 3 to accses)" << endl;
                     cout << "Sandwiches (Enter 4 to accses)" << endl;
 
@@ -350,20 +357,20 @@ int main()
                     {
                         case 1:{
 
-                            cout << "Welcome to Rice Section.We have the following variaty in Rice" << endl;
-                            cout << "Plain Boiled Rice (Enter 1 to accses)" << endl;
-                            cout << "Birayni (Enter 2 to accses)" << endl;
-                            cout << "Yakhni pulao(Enter 3 to accses)" << endl;
-                            cout << "Chinese pulao (Enter 4 to accses)" << endl;
+                            cout << "Welcome to Fries Section.We have the following variaty in Fries" << endl;
+                            cout << "Plain Fries with sause (Enter 1 to accses)" << endl;
+                            cout << "Jumbo Fries (Enter 2 to accses)" << endl;
+                            cout << "Dounut Fries(Enter 3 to accses)" << endl;
+                            // cout << "Chinese pulao (Enter 4 to accses)" << endl;
 
-                            cin >> Rice_Section_Choice;
-                            switch (Rice_Section_Choice)
+                            cin >> Fries_Section_Choice;
+                            switch (Fries_Section_Choice)
                             {
                             case 1:
 
-                                cout << "One full plate of Plain Boiled Rice is 100RS-/ ONLY" << endl;
+                                cout << "One full plate of Plain Boiled Rice is 100RS-/ ONLY (Half plate also Available)" << endl;
                                 cout << "Please Enter number of plates you want";
-                                cin >> Rice_Section_Plate_Choice;
+                                cin >> Fries_Section_Plate_Choice;
 
                                 // Here the price calculation of  rice will be calculated
 
