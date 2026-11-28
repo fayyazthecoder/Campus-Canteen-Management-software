@@ -596,7 +596,7 @@ int main()
             cout << endl;
         }
 
-        else if (user_Selection == "shopkeeper")
+        else if (user_Selection == "shopowner")
         {
             cout << "-----------SHOP 1:Hot Meal Stall (Enter 1 to acces Shop No 1) -----------" << endl;
             cout << "-----------SHOP 2:Fast Food Corner (Enter 2 to acces Shop No 2) -----------" << endl;
@@ -632,6 +632,16 @@ int main()
                 }
 
                 cout << "Welcome to You Shop " << Shop_1_Id;
+
+                cout<<"View your product (Enter 1 to access)"<<endl;
+                cout<<"Add in your product (Enter 2 to access)"<<endl;
+                cout<<"Update in your product (Enter 3 to access)"<<endl;
+                cout<<"Remove in your product (Enter 4 to access)"<<endl;
+                cout<<"View Sales of your product (Enter 5 to access)"<<endl;
+                cout<<"View your product (Enter 6to access)"<<endl;
+                cout<<"View your product (Enter 7to access)"<<endl;
+
+
 
                 break;
             }
