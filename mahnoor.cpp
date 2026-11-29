@@ -174,5 +174,4 @@ int main()
         else
             cout << "Invalid or Insufficient Stock!\n";
     }
-
-   
+}
