@@ -13,7 +13,7 @@ int main()
 
      while (Main_Choice != 0)
      {
-          cout << "-----------Are you a student or Shoopekeper-----------" << endl;
+          cout << "-----------Are you a student or Shopkeeper-----------" << endl;
           cout << "--------------------1. Student----------------------" << endl;
           cout << "--------------------2. Shop Owner----------------------" << endl;
 
