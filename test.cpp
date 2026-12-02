@@ -758,8 +758,7 @@ int main()
                 cout << "Update in your product (Enter 3 to access)" << endl;
                 cout << "Remove in your product (Enter 4 to access)" << endl;
                 cout << "View Sales of your product (Enter 5 to access)" << endl;
-                cout << "View your product (Enter 6to access)" << endl;
-                cout << "View your product (Enter 7to access)" << endl;
+                
 
                 break;
             }
