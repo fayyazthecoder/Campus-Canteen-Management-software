@@ -1,42 +1,66 @@
 #include <iostream>
+#include <string>
 #include <cctype>
-#include "mahnoor.cpp"
+#include <string>
+#include <algorithm>
+#include "shop_1.cpp"
+#include "shop_2.cpp"
+#include "shop_3.cpp"
+#include "shop_4.cpp"
+#include "shop_5.cpp"
+
 using namespace std;
 int main()
 {
      const int student_IDS[10] = {798, 238, 189, 489, 579, 1022, 211, 230, 322, 344};
-     // int student_ID_Check=0;
-     string user_Selection;
-     int Menu_Choice, student_ID, Main_Choice=0;
-     int Shop_Choice;
+     string user_Selection, Main_Choice;
+     int Menu_Choice, student_ID, Shop_Choice;
+     
+
+     int Shop_Owner_Choice, Shop_Owner_Password, Shop_Owner_Id;
+     int Shop_1_Id = 501;
+     int Shop_2_Id = 502;
+     int Shop_3_Id = 503;
+     int Shop_4_Id = 504;
+     int Shop_5_Id = 505;
+
+     int Shop_1_Password = 1111;
+     int Shop_2_Password = 2222;
+     int Shop_3_Password = 3333;
+     int Shop_4_Password = 4444;
+     int Shop_5_Password = 5555;
+
      cout << "================CAMPUS CANTEEN MANAGMENT SOFTWARE================" << endl;
      cout << "--------------------Welcome to the CANTEEN----------------------" << endl;
 
-     while (Main_Choice != 0)
+     while (user_Selection != "exit")
      {
-          cout << "-----------Are you a student or Shopkeeper-----------" << endl;
+          cout << "-----------Are you a student or Shoopekeper-----------" << endl;
           cout << "--------------------1. Student----------------------" << endl;
           cout << "--------------------2. Shop Owner----------------------" << endl;
+          cout << "--------------------3. Exit----------------------" << endl;
 
           cout << "-----------Enter Your Choice:-----------" << endl;
-          cout << "==";
+          cout << "==>>";
 
           cin >> user_Selection;
+          // Convert every letter in Main_Choice to lowercase
+          for (int i = 0; i < user_Selection.length(); i++)
+          {
+               user_Selection[i] = tolower(user_Selection[i]);
+          }
 
           if (user_Selection == "student")
           {
                cout << "------------Please enter last digits of  your Arid Reg No for varification-----------------" << endl;
+               cout << "==>>";
                cin >> student_ID;
 
-               // for (student_ID_Check; student_ID==student_IDS[student_ID_Check] ;student_ID_Check++)
-               // {
-
-               // }
-               int i = 0;
-               while (student_ID != student_IDS[i])
+               while (find(student_IDS, student_IDS + 10, student_ID) == student_IDS + 10)
                {
-                    cout << "Invalid ID Please enter a correct REG NUM";
-                    i++;
+                    cout << "Invalid ID Please enter a correct REG NUM : ";
+                    cout << "==>>";
+                    cin >> student_ID;
                }
 
                cout << "--------------------Assalam o Alikum " << student_ID << "----------------------" << endl;
@@ -47,13 +71,6 @@ int main()
                cout << "-----------Description of all five shops are as follow: -----------" << endl
                     << endl;
 
-               // The description e.g that wil be used
-               // • The Hot Meal Stall: This is the main food counter serving daily cooked meals, like rice dishes, curries, soups, or traditional lunches.
-               // • The Fast Food Corner: A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles.
-               // • The Juice & Beverage Bar: A specialized drink shop selling fresh fruit juices, milkshakes, smoothies, tea, and coffee.
-               // • The Snack & Bakery Shop: A counter for grab-and-go items, packed snacks, chips, biscuits, patties, pastries, and chocolates.
-               // • The Tuck Shop (Stationery & Supplies): A non-food shop selling essential student or office supplies like notebooks, pens, photocopying services, and basic personal care items.
-
                cout << "-----------SHOP 1:Hot Meal Stall (Enter 1 to acces Shop No 1) -----------" << endl;
                cout << "-----------SHOP 2:Fast Food Corner (Enter 2 to acces Shop No 2) -----------" << endl;
                cout << "-----------SHOP 3:Juice & Beverage Bar (Enter 3 to acces Shop No 3) -----------" << endl;
@@ -61,52 +78,50 @@ int main()
                cout << "-----------SHOP 5:Tuck Shop (Stationery & Supplies) [Enter 5 to acces Shop No 5] -----------" << endl
                     << endl;
 
-               // Getting user input from the shop he wants to visit
-
                cout << "**********Enter Your Desired Shop:************" << endl
                     << endl;
+               cout << "==>>";
+
                cin >> Shop_Choice;
 
                switch (Shop_Choice)
                {
                case 1:
                {
-                    /* code */
-                    cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
-                    cout << "-----------We serve fresh cooked meals, like rice dishes, curries, soups, or traditional lunches.----------" << endl
-                         << endl;
+                    shop_1();
+                    break;
+               }
 
-                    cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;
-                    cout << "-----------We serve fresh cooked meals, like rice dishes, curries, soups, or traditional lunches.----------" << endl
-                         << endl;
+               case 2:
+               {
+                    shop_2();
+                    break;
+               }
 
-                    cout << "What would you like to eat today";
-                    cin >> Menu_Choice;
+               case 3:
+               {
+                    // shop_3();
+                    break;
+               }
 
+               case 4:
+               {
+                    // shop_4();
+                    break;
+               }
+
+               case 5:
+               {
+                    // shop_5();
                     break;
                }
 
                default:
-                    break;
+               {
+                    cout << "Invalid choice! please chose correct option" << endl;
                }
-          }
-
-          else if (user_Selection == "shopkeeper")
-          {
-          }
-
-          else
-          {
-               cout << "Invalid choice please chose correct option";
+               }
           }
      }
      return 0;
 }
-
-
-
-
-
-
-
-

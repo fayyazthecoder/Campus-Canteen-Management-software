@@ -78,8 +78,10 @@ int main()
 
             // The previous Method was in eficient as it would not find the student ID Correctly
             // THis methot uses find() funttion which uses begin() which tells from where to strat and by default it starts from "0" index,and the sencond argument it uses is end which tells where the arry ends and by deafult its value is the last index of the array
+            // while (find(student_IDS, student_IDS + 10, student_ID) == student_IDS + 10)
+            // while (find(begin(student_IDS), end(student_IDS), student_ID) == end(student_IDS))
 
-            while (find(begin(student_IDS), end(student_IDS), student_ID) == end(student_IDS))
+            while (find(student_IDS, student_IDS + 10, student_ID) == student_IDS + 10)
             {
                 cout << "Invalid ID Please enter a correct REG NUM : ";
                 cout << "==>>";
