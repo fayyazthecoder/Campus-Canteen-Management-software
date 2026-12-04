@@ -86,7 +86,7 @@ int main()
                 cout << "Your bill till now is: " << total << endl;
                 break;
             }
-            case 3:
+            case 3:AWT-789
             {
                 cout << "-----------Welcome to Juice and Beverage Bar-----------------" << endl;
                 cout << "1. Mango Juice - 250" << endl;
