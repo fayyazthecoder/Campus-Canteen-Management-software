@@ -1,13 +1,14 @@
 #include <iostream>
 using namespace std;
 
-int Menu_Choice, student_ID, Shop_Choice;
-int Rice_Section_Choice, Rice_Section_Plate_Choice;
-int Soup_Section_Choice, Soup_Section_Bowl_Choice, Bowl_Length;
-int Traditional_Lunches_Section_Choice, Traditional_Lunches_Section_Plate_Choice;
+
 
 void shop_1()
 {
+    int Menu_Choice, student_ID, Shop_Choice;
+int Rice_Section_Choice, Rice_Section_Plate_Choice;
+int Soup_Section_Choice, Soup_Section_Bowl_Choice, Bowl_Length;
+int Traditional_Lunches_Section_Choice, Traditional_Lunches_Section_Plate_Choice;
 
     /* code */
     cout << "--------------------Welcome to HOT MEAL STALL----------------------" << endl;

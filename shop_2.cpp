@@ -1,14 +1,15 @@
 #include <iostream>
 using namespace std;
 
-int Menu_Choice, student_ID, Shop_Choice;
+
+void shop_2()
+{
+    int Menu_Choice, student_ID, Shop_Choice;
 int Burger_Section_Choice, Burger_Length;
 int Sandwiches_Section_Choice, Sandwiches_Length;
 int Fries_Section_Choice, Fries_Section_Plate_Choice;
 int Traditional_Lunches_Section_Choice, Traditional_Lunches_Section_Plate_Choice;
 int Pizza_Section_Choice, Pizza_Section_Size_Choice, Pizza_Section_Quantity_Choice;
-void shop_2()
-{
     cout << "--------------------Welcome to Fast Food Corner----------------------" << endl;
     cout << "-----------A popular spot that serves quick, made-to-order items like burgers, fries, sandwiches, pizza, or noodles..----------" << endl
          << endl;

@@ -106,7 +106,7 @@ int main()
 
                case 4:
                {
-                    // shop_4();
+                    shop_4();
                     break;
                }
 

@@ -1,10 +1,11 @@
 #include<iostream>
 using namespace std;
-    int choice, item, quantity;
-    double total = 0;
+    
 
 
 void shop_3(){
+    int choice, item, quantity;
+    double total = 0;
     cout << "------------------------------" << endl;
             cout << "Welcome to Juice and Beverage Bar" << endl;
             cout << "------------------------------" << endl;
