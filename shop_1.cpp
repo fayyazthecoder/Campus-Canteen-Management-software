@@ -16,9 +16,7 @@ void shop_1()
     cout << "Here is the detailed menu" << endl;
     cout << "Rice Section (Enter 1 to accses)" << endl;
     cout << "Soups(Enter 2 to accses)" << endl;
-    cout << "Traditional lunches (Enter 3 to accses)" << endl
-         << endl;
-
+    cout << "Traditional lunches (Enter 3 to accses)"<< endl;
     cout << "What would you like to eat today:" << endl;
     cout << "==>>";
 
