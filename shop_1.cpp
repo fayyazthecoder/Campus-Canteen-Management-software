@@ -15,14 +15,13 @@ int Traditional_Lunches_Section_Choice, Traditional_Lunches_Section_Plate_Choice
     cout << "-----------We serve fresh cooked meals, like rice dishes, soups, or traditional lunches.----------" << endl
          << endl;
     cout << "Here is the detailed menu" << endl;
-    cout << "Rice Section (Enter 1 to accses)" << endl;
-    cout << "Soups(Enter 2 to accses)" << endl;
-    cout << "Traditional lunches (Enter 3 to accses)"<< endl;
+    cout << "Rice Section (Enter 1 to access)" << endl;
+    cout << "Soups(Enter 2 to access)" << endl;
+    cout << "Traditional lunches (Enter 3 to access)"<< endl;
     cout << "What would you like to eat today:" << endl;
     cout << "==>>";
 
     cin >> Menu_Choice;
-
     switch (Menu_Choice)
     {
     case 1:
