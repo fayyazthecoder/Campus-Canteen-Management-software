@@ -112,7 +112,7 @@ int main()
 
                case 5:
                {
-                    // shop_5();
+                    shop_5();
                     break;
                }
 
