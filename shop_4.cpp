@@ -1,16 +1,16 @@
 #include <iostream>
 using namespace std;
 
-
-
 void shop_4()
 {
     int Menu_Choice, student_ID, Shop_Choice;
-int Samosa_Section_Choice, Samosa_Varieties_Choice;
-int Cakes_Section_Choice, Cakes_Flavours_Choice;
-int Biscuits_Section_Choice, Biscuits_Varieties_Choice;
+    int Samosa_Section_Choice, Samosa_Varieties_Choice;
+    int Cakes_Section_Choice, Cakes_Flavours_Choice;
+    int Biscuits_Section_Choice, Biscuits_Varieties_Choice;
+    char again;
     cout << "--------------------Welcome to Snack and Bakery Shop----------------------" << endl;
     cout << "-----------We serve snacks including samosas,cakes and biscuits.----------" << endl;
+    do {
     cout << "Here is the detailed menu" << endl;
     cout << "Samosas(Enter 1 to access)" << endl;
     cout << "Cakes(Enter 2 to access)" << endl;
@@ -56,6 +56,7 @@ int Biscuits_Section_Choice, Biscuits_Varieties_Choice;
             cout << "Please Choose correct option from the menu" << endl;
             break;
         }
+        break; 
     }
     case 2:
     {
@@ -93,6 +94,7 @@ int Biscuits_Section_Choice, Biscuits_Varieties_Choice;
             cout << "Please Choose correct option from the menu" << endl;
             break;
         }
+        break; 
     }
     case 3:
     {
@@ -130,8 +132,12 @@ int Biscuits_Section_Choice, Biscuits_Varieties_Choice;
             cout << "Please Choose correct option from the menu" << endl;
             break;
         }
+        break;
     }
     }
-    
-    
+    cout << "WOULD YOU LIKE TO ORDER SOMETHING ELSE? Y/N: ";
+    cin >> again;
+
+    } while (again == 'Y' || again == 'y');
+
 }

@@ -1,16 +1,13 @@
-#include<iostream>
-using namespace std;
-    
-
-
 void shop_3(){
      int Menu_Choice, student_ID, Shop_Choice;
      int Mango_Juice_Section_Choice, Mango_Juice_Quantity;
      int Orange_Juice_Section_Choice, Orange_Juice_Quantity;
      int Cold_Drink_Section_Choice, Cold_Drink_Quantity ;
+     char again;
 
     cout << "-------Welcome to Juice and Beverage Bar-------" << endl;
     cout << "-----------We serve fresh juices and beverages.----------" << endl; 
+    do {
     cout << "1. Mango Juice"<< endl;
     cout << "2. Orange Juice"<< endl;
     cout << "3. Cold Drink " << endl;
@@ -48,7 +45,9 @@ switch (Mango_Juice_Quantity)
         cin >> Mango_Juice_Section_Choice;
         break;
     }
-}    
+}
+    break; 
+}
 case 2:
 {
 cout<<"Welcome to Orange Juice Section"<<endl;
@@ -78,6 +77,8 @@ switch (Orange_Juice_Quantity)
         cin >> Orange_Juice_Section_Choice;
         break;
     }
+}
+    break; 
 }
 case 3:
 {
@@ -109,4 +110,15 @@ switch (Cold_Drink_Quantity)
         break;
     }
 }
+    break;
+}
+default:
+    cout << "Please Choose correct option from the menu" << endl;
+    break;
+}
+
+    cout << "Would you like to order anything else? Y/N: ";
+    cin >> again;
+
+    } while (again == 'Y' || again == 'y');
 }
