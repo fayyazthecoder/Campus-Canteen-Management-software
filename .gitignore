@@ -1,0 +1,13 @@
+# Compiled C++ binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+
+# VS Code personal settings (remove if you want to share tasks/launch configs)
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
