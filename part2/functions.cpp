@@ -109,3 +109,46 @@ void sellProduct()
         }
     }
 }
+
+
+void viewSalesRecords()
+{
+    ifstream salesFile("sales.txt");
+
+    if (!salesFile.is_open())
+    {
+        cout << "Unable to open sales file!" << endl;
+        return;
+    }
+
+    string id, name, quantity, price, total;
+
+    cout << "\n========== SALES RECORDS ==========\n";
+
+    bool found = false;
+
+    while (getline(salesFile, id, '|'))
+    {
+        getline(salesFile, name, '|');
+        getline(salesFile, quantity, '|');
+        getline(salesFile, price, '|');
+        getline(salesFile, total);
+
+        found = true;
+
+        cout << "\nProduct ID: " << id << endl;
+        cout << "Product Name: " << name << endl;
+        cout << "Quantity Sold: " << quantity << endl;
+        cout << "Price: Rs. " << price << endl;
+        cout << "Total: Rs. " << total << endl;
+
+        cout << "----------------------------------\n";
+    }
+
+    if (!found)
+    {
+        cout << "No sales records available!" << endl;
+    }
+
+    salesFile.close();
+}
