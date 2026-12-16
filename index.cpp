@@ -10,7 +10,7 @@ using namespace std;
 struct Product
 {
     int id;
-    string name;
+    string name;    
     int price;
     int stock;
 };
