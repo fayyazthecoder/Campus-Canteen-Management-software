@@ -264,6 +264,7 @@ void deleteProduct()
 
 
 // SELL PRODUCT
+
 void sellProduct()
 {
     int searchID, quantity;
@@ -279,6 +280,34 @@ void sellProduct()
     cout << "Enter Product ID: ";
     cin >> searchID;
 
+    // First check whether Product ID exists
+    ifstream checkFile("products.txt");
+
+    string checkID, checkName, checkPrice, checkStock;
+    bool productExists = false;
+
+    while (getline(checkFile, checkID, '|'))
+    {
+        getline(checkFile, checkName, '|');
+        getline(checkFile, checkPrice, '|');
+        getline(checkFile, checkStock);
+
+        if (atoi(checkID.c_str()) == searchID)
+        {
+            productExists = true;
+            break;
+        }
+    }
+
+    checkFile.close();
+
+    if (productExists == false)
+    {
+        cout << "Error: Product ID does not exist!" << endl;
+        return;
+    }
+
+    // Ask quantity only if Product ID exists
     cout << "Enter Quantity to Sell: ";
     cin >> quantity;
 
