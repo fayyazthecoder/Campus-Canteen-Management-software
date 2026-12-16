@@ -72,8 +72,7 @@ int main()
         cout << "===== CAMPUS CANTEEN MANAGEMENT ====="<<endl;
         cout << "1. Product Management"<<endl;
         cout << "2. Sales Management"<<endl;
-        cout << "3. View Sales Records"<<endl;
-        cout << "4. Exit"<<endl;
+        cout << "3. Exit"<<endl;
 
         cout << "Enter choice: ";
         cin >> choice;
@@ -88,11 +87,8 @@ int main()
                 sellProduct();
                 break;
 
-            case 3:
-                viewSalesRecords();
-                break;
 
-            case 4:
+            case 3:
                 cout << "Exiting program!"<<endl;
                 break;
 
@@ -100,7 +96,7 @@ int main()
                 cout << "Invalid choice!"<<endl;
         }
 
-    } while (choice != 4);
+    } while (choice != 3);
 
     return 0;
 }
