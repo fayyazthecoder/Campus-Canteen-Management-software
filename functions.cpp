@@ -261,200 +261,62 @@ void deleteProduct()
         cout << "Product not found!" << endl;
     }
 }
-
-
-// SELL PRODUCT
-
-void sellProduct()
+    
+void addCategory()
 {
-    int searchID, quantity;
-    int availableStock, price, total;
+    int id;
+    string name;
 
-    bool found = false;
-    bool sold = false;
+    cout << "\n========== ADD CATEGORY ==========\n";
 
-    string id, name, productPrice, stock;
+    cout << "Enter Category ID: ";
+    cin >> id;
 
-    cout << "\n========== SALES MANAGEMENT ==========\n";
+    cout << "Enter Category Name: ";
+    cin.ignore();
+    getline(cin, name);
 
-    cout << "Enter Product ID: ";
-    cin >> searchID;
+    ofstream file("categories.txt", ios::app);
 
-    // First check whether Product ID exists
-    ifstream checkFile("products.txt");
+    file << id << "|" << name << endl;
 
-    string checkID, checkName, checkPrice, checkStock;
-    bool productExists = false;
+    file.close();
 
-    while (getline(checkFile, checkID, '|'))
-    {
-        getline(checkFile, checkName, '|');
-        getline(checkFile, checkPrice, '|');
-        getline(checkFile, checkStock);
-
-        if (atoi(checkID.c_str()) == searchID)
-        {
-            productExists = true;
-            break;
-        }
-    }
-
-    checkFile.close();
-
-    if (productExists == false)
-    {
-        cout << "Error: Product ID does not exist!" << endl;
-        return;
-    }
-
-    // Ask quantity only if Product ID exists
-    cout << "Enter Quantity to Sell: ";
-    cin >> quantity;
-
-    if (quantity <= 0)
-    {
-        cout << "Invalid quantity!" << endl;
-        return;
-    }
-
-    ifstream productFile("products.txt");
-    ofstream tempFile("temp.txt");
-
-    if (!productFile.is_open() || !tempFile.is_open())
-    {
-        cout << "Unable to open products file!" << endl;
-        return;
-    }
-
-    while (getline(productFile, id, '|'))
-    {
-        if (!getline(productFile, name, '|') ||
-            !getline(productFile, productPrice, '|') ||
-            !getline(productFile, stock))
-        {
-            break;
-        }
-
-        availableStock = atoi(stock.c_str());
-        price = atoi(productPrice.c_str());
-
-        if (atoi(id.c_str()) == searchID)
-        {
-            found = true;
-
-            if (quantity <= availableStock)
-            {
-                availableStock = availableStock - quantity;
-
-                total = price * quantity;
-
-                stock = to_string(availableStock);
-
-                sold = true;
-            }
-            else
-            {
-                cout << "Not enough stock available!" << endl;
-            }
-        }
-
-        tempFile << id << "|"
-                 << name << "|"
-                 << productPrice << "|"
-                 << stock << endl;
-    }
-
-    productFile.close();
-    tempFile.close();
-
-    if (!found)
-    {
-        remove("temp.txt");
-        cout << "Product not found!" << endl;
-        return;
-    }
-
-    if (!sold)
-    {
-        remove("temp.txt");
-        return;
-    }
-
-    ofstream salesFile("sales.txt", ios::app);
-
-    if (!salesFile.is_open())
-    {
-        remove("temp.txt");
-        cout << "Unable to open sales file!" << endl;
-        return;
-    }
-
-    if (!replaceProductFile())
-    {
-        salesFile.close();
-        return;
-    }
-
-    salesFile << searchID << "|"
-              << name << "|"
-              << quantity << "|"
-              << price << "|"
-              << total << endl;
-
-    salesFile.close();
-
-    cout << "\n========== SALE RECEIPT ==========\n";
-    cout << "Product: " << name << endl;
-    cout << "Quantity: " << quantity << endl;
-    cout << "Price: Rs. " << price << endl;
-    cout << "Total: Rs. " << total << endl;
-
-    cout << "Sale completed successfully!" << endl;
+    cout << "Category added successfully!" << endl;
 }
 
-
-// VIEW SALES RECORDS
-void viewSalesRecords()
+void viewCategories()
 {
-    ifstream salesFile("sales.txt");
+    int id;
+    string categoryID, name;
 
-    if (!salesFile.is_open())
+    ifstream file("categories.txt");
+
+    if (!file.is_open())
     {
-        cout << "Unable to open sales file!" << endl;
+        cout << "No categories found!" << endl;
         return;
     }
 
-    string id, name, quantity, price, total;
-
-    cout << "\n========== SALES RECORDS ==========\n";
+    cout << "\n========== ALL CATEGORIES ==========\n";
 
     bool found = false;
 
-    while (getline(salesFile, id, '|'))
+    while (getline(file, categoryID, '|'))
     {
-        if (!getline(salesFile, name, '|') ||
-            !getline(salesFile, quantity, '|') ||
-            !getline(salesFile, price, '|') ||
-            !getline(salesFile, total))
-        {
-            break;
-        }
+        getline(file, name);
+
+        cout << "Category ID: " << categoryID << endl;
+        cout << "Category Name: " << name << endl;
+        cout << "------------------------" << endl;
 
         found = true;
-
-        cout << "\nProduct ID: " << id << endl;
-        cout << "Product Name: " << name << endl;
-        cout << "Quantity Sold: " << quantity << endl;
-        cout << "Price: Rs. " << price << endl;
-        cout << "Total: Rs. " << total << endl;
-
-        cout << "----------------------------------\n";
     }
 
     if (!found)
     {
-        cout << "No sales records available!" << endl;
+        cout << "No categories available!" << endl;
     }
 
-    salesFile.close();
+    file.close();
 }
