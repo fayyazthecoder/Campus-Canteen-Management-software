@@ -3,7 +3,7 @@
 #include <string>
 #include <cstdlib>
 #include <cstdio>
-// #include "product.h"
+
 
 using namespace std;
 
@@ -16,29 +16,21 @@ struct Product
 };
 #include "functions.cpp"
 
-// Function prototypes
-void addProduct();
-void viewProduct();
-void updateProduct();
-void deleteProduct();
-void sellProduct();
-void viewSalesRecords();
-
-// Product Management Menu
 void productManagement()
 {
     int choice;
 
     do
     {
-        cout << "\n===== PRODUCT MANAGEMENT =====\n";
-        cout << "1. Add Product\n";
-        cout << "2. View Products\n";
-        cout << "3. Update Product\n";
-        cout << "4. Delete Product\n";
-        cout << "5. Back to Main Menu\n";
+        cout << endl << "===== PRODUCT MANAGEMENT =====" << endl;
+        cout << "1. Add Product" << endl;
+        cout << "2. View Products" << endl;
+        cout << "3. Update Product" << endl;
+        cout << "4. Delete Product" << endl;
+        cout << "5. Back to Main Menu" << endl;
 
-        cout << "Enter choice: ";
+        cout << "Enter choice Yoour choice: ";
+        cout<<"==>";
         cin >> choice;
 
         switch (choice)
@@ -63,7 +55,7 @@ void productManagement()
                 break;
 
             default:
-                cout << "Invalid choice!\n";
+                cout << "Invalid choice!<<endl";
         }
 
     } while (choice != 5);
@@ -76,11 +68,12 @@ int main()
 
     do
     {
-        cout << "\n===== CAMPUS CANTEEN MANAGEMENT =====\n";
-        cout << "1. Product Management\n";
-        cout << "2. Sales Management\n";
-        cout << "3. View Sales Records\n";
-        cout << "4. Exit\n";
+        cout << endl;
+        cout << "===== CAMPUS CANTEEN MANAGEMENT ====="<<endl;
+        cout << "1. Product Management"<<endl;
+        cout << "2. Sales Management"<<endl;
+        cout << "3. View Sales Records"<<endl;
+        cout << "4. Exit"<<endl;
 
         cout << "Enter choice: ";
         cin >> choice;
@@ -100,11 +93,11 @@ int main()
                 break;
 
             case 4:
-                cout << "Exiting program!\n";
+                cout << "Exiting program!"<<endl;
                 break;
 
             default:
-                cout << "Invalid choice!\n";
+                cout << "Invalid choice!"<<endl;
         }
 
     } while (choice != 4);
