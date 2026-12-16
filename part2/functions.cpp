@@ -1,13 +1,4 @@
 
-#include <iostream>
-#include <fstream>
-#include <string>
-#include <cstdlib>
-#include <cstdio>
-
-using namespace std;
-
-
 // Replace products file safely
 bool replaceProductFile()
 {
